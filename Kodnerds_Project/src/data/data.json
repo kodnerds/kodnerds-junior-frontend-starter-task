@@ -720,41 +720,5 @@
     "likes": 15,
     "comments": 10,
     "readMore": "#"
-  },
-  {
-    "id": 61,
-    "author": "Faaruq Azeez",
-    "date": "23 May, 2024",
-    "title": "Top Strategies for Water Conservation in Business",
-    "description": "Simple steps for managing water resources effectively.",
-    "image": "./src/assets/img9.jpg",
-    "views": 30,
-    "likes": 15,
-    "comments": 10,
-    "readMore": "#"
-  },
-  {
-    "id": 62,
-    "author": "Faaruq Azeez",
-    "date": "23 May, 2024",
-    "title": "Top Strategies for Water Conservation in Business",
-    "description": "Simple steps for managing water resources effectively.",
-    "image": "./src/assets/img4.jpg",
-    "views": 30,
-    "likes": 15,
-    "comments": 10,
-    "readMore": "#"
-  },
-  {
-    "id": 63,
-    "author": "Faaruq Azeez",
-    "date": "23 May, 2024",
-    "title": "Top Strategies for Water Conservation in Business",
-    "description": "Simple steps for managing water resources effectively.",
-    "image": "./src/assets/img4.jpg",
-    "views": 30,
-    "likes": 15,
-    "comments": 10,
-    "readMore": "#"
   }
 ]

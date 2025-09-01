@@ -22,7 +22,7 @@ const Footer = ({ totalPosts, numberOfPosts, paginate, currentPage }) => {
       >
         Previous
       </p>
-      <ul className="flex  font-bold items-center justify-center gap-0.5">
+      <ul className="flex flex-wrap font-bold items-center justify-center gap-0.5">
         {pageNumbers.map((number) => {
           return (
             <NavBtn
@@ -60,7 +60,7 @@ const NavBtn = ({ number, handleClick, activeBtn, paginate }) => {
     isActive ? "bg-blue-500 text-white" : "bg-white text-blue-500"
   }`;
   return (
-    <div>
+    <div >
       <li
         onClick={() => {
           paginate(number);

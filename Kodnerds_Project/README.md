@@ -1,12 +1,21 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Blogpost Layout
+The project is a basic layout of  blogpost with pagination to move to the next or previous page.
+# How to run the project locally on your machine 
+-Clone the repo
 
-Currently, two official plugins are available:
+git clone:https://github.com/Soph-iee/kodnerds-junior-frontend-starter-task/tree/main/Kodnerds_Project
+cd Kodnerds_Project
+- Run the project locally
+npm run dev
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+ # Features I implemented
+ . Responsive Design
+ . Active Pagination
+ 
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+ # Challenges Faced and how I Solved them
+ - How to build a pagination pagein react. https://youtu.be/IYCa1F-OWmk?si=7W00pH_TqN8iIrOP
+ - How to style active Buttons. I had to go through my old codes to read the code.
+- ChatGPT - Explanation on how to commit my changes and create a pull request
+ 
