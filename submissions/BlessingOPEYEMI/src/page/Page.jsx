@@ -1,9 +1,17 @@
 import Layout from "../components/Layout";
-import data from "../data/data.json";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import Footer from "../components/Footer";
 
 const Page = () => {
+  const [data, setData] = useState([]);
+
+  useEffect(() => {
+    fetch("./data.json")
+      .then((res) => res.json())
+      .then((data) => setData(data))
+      .catch((err) => console.error("error loading JSON:", err));
+  }, []);
+
   const [currentPage, setCurrentPage] = useState(1);
   const [numberOfPosts] = useState(5);
 
