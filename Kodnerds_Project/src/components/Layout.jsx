@@ -1,22 +1,18 @@
 import Footer from "./Footer";
 import Header from "./header";
-import data from "../data/data.json";
 import Card from "./Card";
-import { useState } from "react";
 
-const Layout = () => {
-  const [currentPage, setCurrentPage] = useState(1);
-  const [numberOfPosts, setNumberOfPosts] = useState(6);
+const Layout = ({ data }) => {
   return (
-    <section> 
+    <section>
       <Header />
-      <main className="grid grid-cols-1 gap-4 md:grid-cols-3 lg:grid-cols-4 items-start">
+      <main className="grid grid-cols-1 gap-2 md:grid-cols-3 lg:grid-cols-5 items-stretch px-20 my-6 ">
         {data &&
           data.map((item) => {
             return <Card key={item.id} {...item} />;
           })}
       </main>
-      <Footer />
+    
     </section>
   );
 };

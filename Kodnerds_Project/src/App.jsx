@@ -1,15 +1,10 @@
-import Card from "./components/Card";
-import Layout from "./components/Layout";
-import User from "./components/User";
-
 import "./index.css";
+import Page from "./page/Page";
 
 function App() {
   return (
     <>
-      {/* <User/> */}
-      {/* <Card/> */}
-      <Layout />
+      <Page />
     </>
   );
 }
